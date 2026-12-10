@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Environmental Science portfolio featuring field research, GIS analysis, publications, and ecological restoration projects. (some sort of descirption)" />
+  <title>Molly Frattasio | Environmental Scientist (title you want) </title>
+
+  <!-- Google Fonts: Fraunces (Display/Serif) & Plus Jakarta Sans (Body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+          </svg>
+        </span>
+        <span class="brand-name">Molly Frattasio, (Masters?)</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span class="hamburger"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Research</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#publications" class="nav-link">Publications</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg-pattern" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Environmental Scientist &amp; Ecologist (titles?)</p>
+          <h1 id="hero-title">Translating field data into resilient watershed &amp; climate solutions.(description?)</h1>
+          <p class="hero-lead">
+            I combine watershed hydrology, remote sensing, and community-based conservation to help municipalities, agencies, and land trusts protect ecosystems under a changing climate.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Research</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <!-- Replace '#' with a link to your actual CV PDF -->
+            <a href="#" class="btn btn-ghost" download>Download CV</a>
+          </div>
+          <div class="hero-meta">
+            <span>Based in Chesapeake Bay, Maryland</span>
+            <span aria-hidden="true">&bull;</span>
+            <span>Open to Research Collaborations &amp; Or something else here</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Replace the placeholder div with <img src="profile.jpg" alt="Portrait of Molly Frattasio" class="profile-photo"> -->
+          <div class="profile-card">
+            <div class="hero-visual">
+              <div class="profile-card">
+                <img src="profile.jpg" alt="Portrait of Molly Frattasio" class="profile-photo">
+                <div class="profile-badge">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span>Field Season 2026 Active</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== IMPACT METRICS ==================== -->
+    <section class="metrics-bar" aria-label="Research Impact Summary">
+      <div class="container metrics-grid">
+        <div class="metric-item">
+          <span class="metric-value">14+</span>
+          <span class="metric-label">Watersheds Monitored</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">18</span>
+          <span class="metric-label">Peer-Reviewed Papers</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">2,400</span>
+          <span class="metric-label">Acres Restored</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">7 yrs</span>
+          <span class="metric-label">Field &amp; GIS Experience</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT & FOCUS AREAS ==================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">About &amp; Focus Areas</p>
+          <h2 id="about-title">Bridging field ecology and spatial data science</h2>
+          <p class="section-intro">
+            My work sits at the intersection of hands-on environmental monitoring and quantitative spatial modeling. From deploying in-situ water quality sensors to analyzing multi-decadal satellite imagery, I focus on producing actionable evidence for conservation policy.
+          </p>
+        </div>
+
+        <div class="focus-grid">
+          <article class="focus-card">
+            <div class="focus-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+              </svg>
+            </div>
+            <h3>Watershed Hydrology</h3>
+            <p>Streamflow modeling, nutrient runoff tracking, and real-time water quality sensor networks for freshwater resilience.</p>
+          </article>
+
+          <article class="focus-card">
+            <div class="focus-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/>
+                <line x1="9" y1="3" x2="9" y2="18"/>
+                <line x1="15" y1="6" x2="15" y2="21"/>
+              </svg>
+            </div>
+            <h3>GIS &amp; Remote Sensing</h3>
+            <p>Land-cover change detection, LiDAR canopy mapping, and habitat suitability analysis using QGIS, ArcGIS Pro, and Google Earth Engine.</p>
+          </article>
+
+          <article class="focus-card">
+            <div class="focus-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22v-7"/>
+                <path d="M9 12H5a4 4 0 0 1 0-8h.5a5.5 5.5 0 0 1 11 0H17a4 4 0 0 1 0 8h-4"/>
+              </svg>
+            </div>
+            <h3>Ecological Restoration</h3>
+            <p>Wetland rehabilitation, invasive species management, and native biodiversity benchmarking across riparian corridors.</p>
+          </article>
+
+          <article class="focus-card">
+            <div class="focus-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <h3>Climate &amp; Carbon Policy</h3>
+            <p>Soil organic carbon accounting, urban heat island mitigation planning, and environmental impact assessments (NEPA/CEQA).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESEARCH PROJECTS ==================== -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Selected Research &amp; Fieldwork</p>
+          <h2 id="projects-title">Projects &amp; Case Studies</h2>
+          <p class="section-intro">
+            Filter by discipline or select any project to view methodology, tools, and field outcomes.
+          </p>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+          <button class="filter-btn" data-filter="hydrology" aria-pressed="false">Hydrology</button>
+          <button class="filter-btn" data-filter="gis" aria-pressed="false">GIS &amp; Mapping</button>
+          <button class="filter-btn" data-filter="restoration" aria-pressed="false">Restoration</button>
+          <button class="filter-btn" data-filter="climate" aria-pressed="false">Climate Policy</button>
+        </div>
+
+        <!-- Project Cards injected dynamically by script.js -->
+        <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE & EDUCATION ==================== -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Background</p>
+          <h2 id="experience-title">Experience &amp; Education</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">2025 &ndash; Present</span>
+              <span class="timeline-type">Education</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Masters in Environmental Science &amp; Marine-Estuarine</h3>
+              <p class="timeline-org">University of Maryland Center for Environmental Science &bull; Chesapeake Bay, MD</p>
+              <p>Dissertation: <em>Short description here.</em></p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">2024 &ndash; 2025</span>
+              <span class="timeline-type">Role</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Field Teacher</h3>
+              <p class="timeline-org">Mass Audobon &bull; Canton, MA</p>
+              <ul>
+                <li>Designed and operated culturally responsive nature and climate change education via the utilization of makerspace tools.</li>
+                <li>Taught the intersection between art and ecology across all ages, from leading field trips to community programs.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">2024</span>
+              <span class="timeline-type">Role</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Wild at Art Nature Camp MakerSpace Counselor</h3>
+              <p class="timeline-org">Mass Audobon &bull; Canton, MA</p>
+              <ul>
+                <li>Responsible for developing and teaching nature-based lessons through the means of art and technology; fostering environmental stewardship while creating an inclusive space for all participants.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">2020 &ndash; 2024</span>
+              <span class="timeline-type">Education</span>
+            </div>
+            <div class="timeline-content">
+              <h3>B.S. in Biology & B.S. in Spanish</h3>
+              <p class="timeline-org">Bucknell University &bull; Lewisburg, PA</p>
+              <p>Graduated Magna Cum Laude. Or anything else you want to add here</p>
+            </div>
+          </article>
+
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">2023</span>
+              <span class="timeline-type">Role</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Research and Monitoring Intern</h3>
+              <p class="timeline-org">North and South Rivers Watershed Association &bull; Norwell, MA</p>
+              <ul>
+                <li>Appointed to habitat ecology & conservation; planned and conducted projects in invasive species management and blue mussel restoration.</li>
+                <li>Assisted in water testing, salt marsh transect surveys, and data wrangling/analysis from a variety of monitoring stations. </li>
+                <li>Gained experience in science communication and writing for a nonprofit organization.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">2021-2024</span>
+              <span class="timeline-type">Role</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Makerspace Role?</h3>
+              <p class="timeline-org">Bucknell University &bull; Lewisburg, PA</p>
+              <ul>
+                <li>Responsibilities or skills learned or something</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <!-- ==================== PUBLICATIONS ==================== -->
+    <section class="section section-alt" id="publications" aria-labelledby="publications-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Academic Output</p>
+          <h2 id="publications-title">Selected Publications</h2>
+        </div>
+
+        <ol class="publications-list">
+          <li class="pub-item">
+            <div class="pub-year">2025</div>
+            <div class="pub-body">
+              <h3>Multi-sensor remote sensing of post-wildfire riparian recovery in Pacific Northwest watersheds</h3>
+              <p class="pub-authors"><strong>A. Rivera</strong>, M. Chen, &amp; L. Morales</p>
+              <p class="pub-journal"><em>Environmental Research Letters</em>, Vol. 20(4), pp. 112&ndash;129.</p>
+              <div class="pub-links">
+                <a href="#" class="pub-link">DOI: 10.1088/1748-9326/example</a>
+                <a href="#" class="pub-link">PDF Preprint</a>
+                <a href="#" class="pub-link">Dataset (Zenodo)</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-item">
+            <div class="pub-year">2024</div>
+            <div class="pub-body">
+              <h3>Quantifying urban heat island mitigation from decentralized green stormwater infrastructure</h3>
+              <p class="pub-authors"><strong>A. Rivera</strong> &amp; K. Patel</p>
+              <p class="pub-journal"><em>Landscape and Urban Planning</em>, Vol. 242, 104952.</p>
+              <div class="pub-links">
+                <a href="#" class="pub-link">DOI: 10.1016/j.landurbplan.example</a>
+                <a href="#" class="pub-link">PDF Preprint</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-item">
+            <div class="pub-year">2022</div>
+            <div class="pub-body">
+              <h3>Soil organic carbon sequestration rates across restored tidal marshes: A 10-year chronosequence</h3>
+              <p class="pub-authors">J. Okafor, <strong>A. Rivera</strong>, &amp; T. Lindqvist</p>
+              <p class="pub-journal"><em>Estuaries and Coasts</em>, Vol. 45(7), pp. 1890&ndash;1906.</p>
+              <div class="pub-links">
+                <a href="#" class="pub-link">DOI: 10.1007/s12237-022-example</a>
+                <a href="#" class="pub-link">Code Repository</a>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS & CERTIFICATIONS ==================== -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Technical Toolkit</p>
+          <h2 id="skills-title">Skills, Methods &amp; Certifications</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>GIS &amp; Remote Sensing</h3>
+            <ul class="tag-list">
+              <li>QGIS</li>
+              <li>ArcGIS Pro</li>
+              <li>Google Earth Engine</li>
+              <li>LiDAR Processing</li>
+              <li>Sentinel-2 / Landsat</li>
+              <li>Leaflet / Mapbox</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Data &amp; Modeling</h3>
+            <ul class="tag-list">
+              <li>R (tidyverse, sf, terra)</li>
+              <li>Python (GeoPandas, Rasterio)</li>
+              <li>HEC-RAS / SWAT</li>
+              <li>SQL / PostGIS</li>
+              <li>Time-Series Analysis</li>
+              <li>Git / Reproducible Workflows</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Field &amp; Lab Methods</h3>
+            <ul class="tag-list">
+              <li>Wetland Delineation</li>
+              <li>Water Quality Sondes</li>
+              <li>Soil Core Sampling</li>
+              <li>eDNA Collection</li>
+              <li>UAV / Drone Mapping</li>
+              <li>Macroinvertebrate Surveys</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Certifications &amp; Policy</h3>
+            <ul class="tag-list">
+              <li>Certified Wetland Scientist (PWS)</li>
+              <li>FAA Part 107 Drone Pilot</li>
+              <li>NEPA / ESA Compliance</li>
+              <li>40-Hr HAZWOPER</li>
+              <li>Wilderness First Aid</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Get in Touch</p>
+          <h2 id="contact-title">Let&rsquo;s collaborate on your next environmental initiative</h2>
+          <p>
+            Available for research partnerships, technical advisory roles, speaking engagements, and environmental impact consulting.
+          </p>
+
+          <ul class="contact-links">
+            <li>
+              <strong>Email:</strong>
+              <a href="mailto:alex.rivera@example.org">alex.rivera@example.org</a>
+            </li>
+            <li>
+              <strong>Location:</strong>
+              <span>Portland, Oregon (Pacific Northwest &amp; Remote)</span>
+            </li>
+          </ul>
+
+          <div class="social-links" aria-label="Academic and professional profiles">
+            <a href="#" class="social-pill">ORCID</a>
+            <a href="#" class="social-pill">Google Scholar</a>
+            <a href="#" class="social-pill">ResearchGate</a>
+            <a href="#" class="social-pill">LinkedIn</a>
+            <a href="#" class="social-pill">GitHub</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Dr. Jordan Lee" required />
+            <span class="error-msg" id="name-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="jordan@organization.org" required />
+            <span class="error-msg" id="email-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Inquiry Type</label>
+            <select id="topic" name="topic">
+              <option value="research">Research Collaboration</option>
+              <option value="consulting">Environmental Consulting / GIS</option>
+              <option value="speaking">Speaking / Guest Lecture</option>
+              <option value="other">General Inquiry</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project, timeline, or question..." required></textarea>
+            <span class="error-msg" id="message-error" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Molly Frattasio, All rights reserved.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT DETAIL MODAL ==================== -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button class="modal-close" id="modal-close" aria-label="Close project details">&times;</button>
+      <div class="modal-body" id="modal-body">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
